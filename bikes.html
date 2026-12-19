@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bikes | AutoVerse</title>
+  <meta name="description" content="Explore sports, superbikes, cruiser and naked bikes at AutoVerse — specifications, prices and details.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo" aria-label="AutoVerse home">
+        <span class="logo-mark">A</span>
+        <span class="logo-text">AUTO<span>VERSE</span></span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-checkbox" aria-label="Toggle navigation">
+      <label for="nav-toggle" class="nav-toggle"><i class="fa-solid fa-bars"></i><i class="fa-solid fa-xmark"></i></label>
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li class="has-dropdown">
+            <a href="cars.html">Cars <i class="fa-solid fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="cars.html">All Cars</a></li>
+              <li><a href="cars.html">Luxury Cars</a></li>
+              <li><a href="cars.html">Sports Cars</a></li>
+              <li><a href="cars.html">SUV &amp; Sedan</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="bikes.html" class="active">Bikes <i class="fa-solid fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="bikes.html">All Bikes</a></li>
+              <li><a href="bikes.html">Sports Bikes</a></li>
+              <li><a href="bikes.html">Super Bikes</a></li>
+              <li><a href="bikes.html">Cruiser &amp; Naked</a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="contact.html" class="btn btn--primary btn--sm nav-cta">Enquire Now</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== PAGE HERO ========== -->
+    <section class="page-hero page-hero--bikes">
+      <div class="container">
+        <nav class="breadcrumb"><a href="index.html">Home</a> <i class="fa-solid fa-chevron-right"></i> <span>Bikes</span></nav>
+        <h1>Explore <span>Bikes</span></h1>
+        <p>Pure performance on two wheels — from razor-sharp sports machines to relaxed cruisers and aggressive naked bikes.</p>
+      </div>
+    </section>
+
+    <!-- ========== LISTING ========== -->
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <span class="filter-bar__label">Categories</span>
+          <button type="button" class="filter-chip is-active">All Bikes</button>
+          <button type="button" class="filter-chip">Sports</button>
+          <button type="button" class="filter-chip">Superbikes</button>
+          <button type="button" class="filter-chip">Cruiser</button>
+          <button type="button" class="filter-chip">Naked</button>
+          <span class="results-note">Showing 8 vehicles</span>
+        </div>
+
+        <div class="vehicle-grid">
+          <article class="vehicle-card">
+            <div class="vehicle-card__media"><img src="assets/images/bikes/kawasaki-ninja-1000.jpg" alt="Kawasaki Ninja ZX-10R"><span class="badge">Sports</span></div>
+            <div class="vehicle-card__body">
+              <span class="vehicle-card__brand">Kawasaki</span>
+              <h3>Ninja ZX-10R</h3>
+              <div class="vehicle-card__price">₹18.50 Lakh <small>*</small></div>
+              <ul class="vehicle-card__specs"><li><i class="fa-solid fa-gauge-high"></i> 998cc</li><li><i class="fa-solid fa-motorcycle"></i> Sports</li><li><i class="fa-solid fa-gas-pump"></i> Petrol</li></ul>
+              <div class="vehicle-card__foot"><a href="bike-details.html" class="btn btn--outline btn--block btn--sm">View Details <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+          </article>
+
+          <article class="vehicle-card">
+            <div class="vehicle-card__media"><img src="assets/images/bikes/ducati-panigale-v4.jpg" alt="Ducati Panigale V4"><span class="badge">Superbike</span></div>
+            <div class="vehicle-card__body">
+              <span class="vehicle-card__brand">Ducati</span>
+              <h3>Panigale V4</h3>
+              <div class="vehicle-card__price">₹30 Lakh <small>*</small></div>
+              <ul class="vehicle-card__specs"><li><i class="fa-solid fa-gauge-high"></i> 1103cc</li><li><i class="fa-solid fa-motorcycle"></i> Sports</li><li><i class="fa-solid fa-gas-pump"></i> Petrol</li></ul>
+              <div class="vehicle-card__foot"><a href="bike-details.html" class="btn btn--outline btn--block btn--sm">View Details <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+          </article>
+
+          <article class="vehicle-card">
+            <div class="vehicle-card__media"><img src="assets/images/bikes/bike-extra.jpg" alt="Yamaha YZF-R6"><span class="badge">Superbike</span></div>
+            <div class="vehicle-card__body">
+              <span class="vehicle-card__brand">Yamaha</span>
+              <h3>YZF-R6</h3>
+              <div class="vehicle-card__price">₹14.50 Lakh <small>*</small></div>
+              <ul class="vehicle-card__specs"><li><i class="fa-solid fa-gauge-high"></i> 599cc</li><li><i class="fa-solid fa-motorcycle"></i> Sports</li><li><i class="fa-solid fa-gas-pump"></i> Petrol</li></ul>
+              <div class="vehicle-card__foot"><a href="bike-details.html" class="btn btn--outline btn--block btn--sm">View Details <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+          </article>
+
+          <article class="vehicle-card">
+            <div class="vehicle-card__media"><img src="assets/images/bikes/yamaha-mt09.jpg" alt="Yamaha MT-09"><span class="badge badge--dark">Naked</span></div>
+            <div class="vehicle-card__body">
+              <span class="vehicle-card__brand">Yamaha</span>
+              <h3>MT-09</h3>
+              <div class="vehicle-card__price">₹10.60 Lakh <small>*</small></div>
+              <ul class="vehicle-card__specs"><li><i class="fa-solid fa-gauge-high"></i> 890cc</li><li><i class="fa-solid fa-motorcycle"></i> Naked</li><li><i class="fa-solid fa-gas-pump"></i> Petrol</li></ul>
+              <div class="vehicle-card__foot"><a href="bike-details.html" class="btn btn--outline btn--block btn--sm">View Details <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+          </article>
+
+          <article class="vehicle-card">
+            <div class="vehicle-card__media"><img src="assets/images/bikes/cruiser.jpg" alt="Harley-Davidson LiveWire"><span class="badge badge--dark">Cruiser</span></div>
+            <div class="vehicle-card__body">
+              <span class="vehicle-card__brand">Harley-Davidson</span>
+              <h3>LiveWire</h3>
+              <div class="vehicle-card__price">₹11.50 Lakh <small>*</small></div>
+              <ul class="vehicle-card__specs"><li><i class="fa-solid fa-plug"></i> Electric</li><li><i class="fa-solid fa-motorcycle"></i> Cruiser</li><li><i class="fa-solid fa-bolt"></i> Silent Drive</li></ul>
+              <div class="vehicle-card__foot"><a href="bike-details.html" class="btn btn--outline btn--block btn--sm">View Details <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+          </article>
+
+          <article class="vehicle-card">
+            <div class="vehicle-card__media"><img src="assets/images/bikes/naked-bike.jpg" alt="KTM Duke 390"><span class="badge badge--dark">Naked</span></div>
+            <div class="vehicle-card__body">
+              <span class="vehicle-card__brand">KTM</span>
+              <h3>Duke 390</h3>
+              <div class="vehicle-card__price">₹3.20 Lakh <small>*</small></div>
+              <ul class="vehicle-card__specs"><li><i class="fa-solid fa-gauge-high"></i> 373cc</li><li><i class="fa-solid fa-motorcycle"></i> Naked</li><li><i class="fa-solid fa-gas-pump"></i> Petrol</li></ul>
+              <div class="vehicle-card__foot"><a href="bike-details.html" class="btn btn--outline btn--block btn--sm">View Details <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+          </article>
+
+          <article class="vehicle-card">
+            <div class="vehicle-card__media"><img src="assets/images/bikes/bike-hero.jpg" alt="KTM RC 390"><span class="badge">Sports</span></div>
+            <div class="vehicle-card__body">
+              <span class="vehicle-card__brand">KTM</span>
+              <h3>RC 390</h3>
+              <div class="vehicle-card__price">₹3.25 Lakh <small>*</small></div>
+              <ul class="vehicle-card__specs"><li><i class="fa-solid fa-gauge-high"></i> 373cc</li><li><i class="fa-solid fa-motorcycle"></i> Sports</li><li><i class="fa-solid fa-gas-pump"></i> Petrol</li></ul>
+              <div class="vehicle-card__foot"><a href="bike-details.html" class="btn btn--outline btn--block btn--sm">View Details <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+          </article>
+
+          <article class="vehicle-card">
+            <div class="vehicle-card__media"><img src="assets/images/bikes/ducati-supersport.jpg" alt="Ducati SuperSport S"><span class="badge">Sports</span></div>
+            <div class="vehicle-card__body">
+              <span class="vehicle-card__brand">Ducati</span>
+              <h3>SuperSport S</h3>
+              <div class="vehicle-card__price">₹14.80 Lakh <small>*</small></div>
+              <ul class="vehicle-card__specs"><li><i class="fa-solid fa-gauge-high"></i> 937cc</li><li><i class="fa-solid fa-motorcycle"></i> Sports</li><li><i class="fa-solid fa-gas-pump"></i> Petrol</li></ul>
+              <div class="vehicle-card__foot"><a href="bike-details.html" class="btn btn--outline btn--block btn--sm">View Details <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="listing-note">
+          <i class="fa-solid fa-circle-info"></i>
+          <div>Category chips, search and filters are shown for layout demonstration only — filtering is not functional in this frontend-only website. * Prices are illustrative UI content, not verified on-road prices.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta__inner">
+        <div>
+          <span class="eyebrow">Need guidance?</span>
+          <h2>Find Your <span>Dream Bike</span></h2>
+          <p>Ask our team about specifications, availability and more.</p>
+        </div>
+        <a href="contact.html" class="btn btn--primary btn--lg">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <a href="index.html" class="logo"><span class="logo-mark">A</span><span class="logo-text">AUTO<span>VERSE</span></span></a>
+          <p>A premium automobile showcase where luxury cars and performance bikes come together. Drive your dream, ride your passion.</p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer__col"><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="cars.html">Cars</a></li><li><a href="bikes.html">Bikes</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer__col"><h4>Categories</h4><ul><li><a href="cars.html">Luxury Cars</a></li><li><a href="cars.html">Sports Cars</a></li><li><a href="cars.html">SUV &amp; Sedan</a></li><li><a href="bikes.html">Sports Bikes</a></li><li><a href="bikes.html">Super Bikes</a></li></ul></div>
+        <div class="footer__col"><h4>Contact</h4><ul class="footer__contact"><li><i class="fa-solid fa-location-dot"></i><span>12 Performance Avenue, Motormap District, Mumbai 400001</span></li><li><i class="fa-solid fa-phone"></i><span>+91 98765 43210</span></li><li><i class="fa-solid fa-envelope"></i><span>hello@autoverse.example</span></li><li><i class="fa-solid fa-clock"></i><span>Mon – Sat, 10:00 AM – 7:00 PM</span></li></ul></div>
+      </div>
+      <div class="footer__bottom"><span>© 2026 AutoVerse. All rights reserved.</span><span>Drive Your Dream. <strong>Ride Your Passion.</strong></span></div>
+    </div>
+  </footer>
+
+</body>
+</html>

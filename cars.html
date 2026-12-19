@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cars | AutoVerse</title>
+  <meta name="description" content="Explore luxury, sports, SUV and sedan cars at AutoVerse — specifications, prices and details.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo" aria-label="AutoVerse home">
+        <span class="logo-mark">A</span>
+        <span class="logo-text">AUTO<span>VERSE</span></span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-checkbox" aria-label="Toggle navigation">
+      <label for="nav-toggle" class="nav-toggle"><i class="fa-solid fa-bars"></i><i class="fa-solid fa-xmark"></i></label>
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li class="has-dropdown">
+            <a href="cars.html" class="active">Cars <i class="fa-solid fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="cars.html">All Cars</a></li>
+              <li><a href="cars.html">Luxury Cars</a></li>
+              <li><a href="cars.html">Sports Cars</a></li>
+              <li><a href="cars.html">SUV &amp; Sedan</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="bikes.html">Bikes <i class="fa-solid fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="bikes.html">All Bikes</a></li>
+              <li><a href="bikes.html">Sports Bikes</a></li>
+              <li><a href="bikes.html">Super Bikes</a></li>
+              <li><a href="bikes.html">Cruiser &amp; Naked</a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="contact.html" class="btn btn--primary btn--sm nav-cta">Enquire Now</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== PAGE HERO ========== -->
+    <section class="page-hero page-hero--cars">
+      <div class="container">
+        <nav class="breadcrumb"><a href="index.html">Home</a> <i class="fa-solid fa-chevron-right"></i> <span>Cars</span></nav>
+        <h1>Explore <span>Cars</span></h1>
+        <p>From everyday elegance to outright exhilaration — browse our complete collection of luxury, sports, SUV and sedan cars.</p>
+      </div>
+    </section>
+
+    <!-- ========== LISTING ========== -->
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <span class="filter-bar__label">Categories</span>
+          <button type="button" class="filter-chip is-active">All Cars</button>
+          <button type="button" class="filter-chip">Luxury</button>
+          <button type="button" class="filter-chip">Sports</button>
+          <button type="button" class="filter-chip">SUV</button>
+          <button type="button" class="filter-chip">Sedan</button>
+          <span class="results-note">Showing 9 vehicles</span>
+        </div>
+
+        <div class="vehicle-grid">
+          <article class="vehicle-card">
+            <div class="vehicle-card__media"><img src="assets/images/cars/bmw-m4.jpg" alt="BMW M4 Competition"><span class="badge">Luxury</span></div>
+            <div class="vehicle-card__body">
+              <span class="vehicle-card__brand">BMW</span>
+              <h3>M4 Competition</h3>
+              <div class="vehicle-card__price">₹1.55 Cr <small>*</small></div>
+              <ul class="vehicle-card__specs"><li><i class="fa-solid fa-gas-pump"></i> Petrol</li><li><i class="fa-solid fa-gears"></i> Automatic</li><li><i class="fa-solid fa-gauge-high"></i> 2993cc</li></ul>
+              <div class="vehicle-card__foot"><a href="car-details.html" class="btn btn--outline btn--block btn--sm">View Details <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+          </article>
+
+          <article class="vehicle-card">
+            <div class="vehicle-card__media"><img src="assets/images/cars/mercedes-amg.jpg" alt="Mercedes AMG GT"><span class="badge">Luxury</span></div>
+            <div class="vehicle-card__body">
+              <span class="vehicle-card__brand">Mercedes-Benz</span>
+              <h3>AMG GT</h3>
+              <div class="vehicle-card__price">₹2.71 Cr <small>*</small></div>
+              <ul class="vehicle-card__specs"><li><i class="fa-solid fa-gas-pump"></i> Petrol</li><li><i class="fa-solid fa-gears"></i> Automatic</li><li><i class="fa-solid fa-gauge-high"></i> V8</li></ul>
+              <div class="vehicle-card__foot"><a href="car-details.html" class="btn btn--outline btn--block btn--sm">View Details <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+          </article>
+
+          <article class="vehicle-card">
+            <div class="vehicle-card__media"><img src="assets/images/cars/lamborghini.jpg" alt="Lamborghini Huracan STO"><span class="badge">Supercar</span></div>
+            <div class="vehicle-card__body">
+              <span class="vehicle-card__brand">Lamborghini</span>
+              <h3>Huracán STO</h3>
+              <div class="vehicle-card__price">₹3.45 Cr <small>*</small></div>
+              <ul class="vehicle-card__specs"><li><i class="fa-solid fa-gas-pump"></i> Petrol</li><li><i class="fa-solid fa-gears"></i> Automatic</li><li><i class="fa-solid fa-gauge-high"></i> 5.2L V10</li></ul>
+              <div class="vehicle-card__foot"><a href="car-details.html" class="btn btn--outline btn--block btn--sm">View Details <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+          </article>
+
+          <article class="vehicle-card">
+            <div class="vehicle-card__media"><img src="assets/images/cars/audi-r8.jpg" alt="Audi R8 V10"><span class="badge">Sports</span></div>
+            <div class="vehicle-card__body">
+              <span class="vehicle-card__brand">Audi</span>
+              <h3>R8 V10 Performance</h3>
+              <div class="vehicle-card__price">₹2.72 Cr <small>*</small></div>
+              <ul class="vehicle-card__specs"><li><i class="fa-solid fa-gas-pump"></i> Petrol</li><li><i class="fa-solid fa-gears"></i> Automatic</li><li><i class="fa-solid fa-gauge-high"></i> 5.2L</li></ul>
+              <div class="vehicle-card__foot"><a href="car-details.html" class="btn btn--outline btn--block btn--sm">View Details <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+          </article>
+
+          <article class="vehicle-card">
+            <div class="vehicle-card__media"><img src="assets/images/cars/porsche-911.jpg" alt="Porsche 911 Carrera"><span class="badge">Sports</span></div>
+            <div class="vehicle-card__body">
+              <span class="vehicle-card__brand">Porsche</span>
+              <h3>911 Carrera</h3>
+              <div class="vehicle-card__price">₹1.86 Cr <small>*</small></div>
+              <ul class="vehicle-card__specs"><li><i class="fa-solid fa-gas-pump"></i> Petrol</li><li><i class="fa-solid fa-gears"></i> Automatic</li><li><i class="fa-solid fa-gauge-high"></i> 3.0L</li></ul>
+              <div class="vehicle-card__foot"><a href="car-details.html" class="btn btn--outline btn--block btn--sm">View Details <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+          </article>
+
+          <article class="vehicle-card">
+            <div class="vehicle-card__media"><img src="assets/images/cars/ferrari.jpg" alt="Ferrari Roma"><span class="badge">Luxury</span></div>
+            <div class="vehicle-card__body">
+              <span class="vehicle-card__brand">Ferrari</span>
+              <h3>Roma</h3>
+              <div class="vehicle-card__price">₹3.76 Cr <small>*</small></div>
+              <ul class="vehicle-card__specs"><li><i class="fa-solid fa-gas-pump"></i> Petrol</li><li><i class="fa-solid fa-gears"></i> Automatic</li><li><i class="fa-solid fa-gauge-high"></i> 3.9L V8</li></ul>
+              <div class="vehicle-card__foot"><a href="car-details.html" class="btn btn--outline btn--block btn--sm">View Details <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+          </article>
+
+          <article class="vehicle-card">
+            <div class="vehicle-card__media"><img src="assets/images/cars/mclaren.jpg" alt="Chevrolet Camaro ZL1"><span class="badge">Sports</span></div>
+            <div class="vehicle-card__body">
+              <span class="vehicle-card__brand">Chevrolet</span>
+              <h3>Camaro ZL1</h3>
+              <div class="vehicle-card__price">₹1.29 Cr <small>*</small></div>
+              <ul class="vehicle-card__specs"><li><i class="fa-solid fa-gas-pump"></i> Petrol</li><li><i class="fa-solid fa-gears"></i> Automatic</li><li><i class="fa-solid fa-gauge-high"></i> 6.2L V8</li></ul>
+              <div class="vehicle-card__foot"><a href="car-details.html" class="btn btn--outline btn--block btn--sm">View Details <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+          </article>
+
+          <article class="vehicle-card">
+            <div class="vehicle-card__media"><img src="assets/images/cars/suv.jpg" alt="Ford Expedition"><span class="badge badge--dark">SUV</span></div>
+            <div class="vehicle-card__body">
+              <span class="vehicle-card__brand">Ford</span>
+              <h3>Expedition</h3>
+              <div class="vehicle-card__price">₹1.05 Cr <small>*</small></div>
+              <ul class="vehicle-card__specs"><li><i class="fa-solid fa-gas-pump"></i> Petrol</li><li><i class="fa-solid fa-gears"></i> Automatic</li><li><i class="fa-solid fa-gauge-high"></i> 3.5L</li></ul>
+              <div class="vehicle-card__foot"><a href="car-details.html" class="btn btn--outline btn--block btn--sm">View Details <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+          </article>
+
+          <article class="vehicle-card">
+            <div class="vehicle-card__media"><img src="assets/images/cars/sedan.jpg" alt="Mercedes-Benz CLA"><span class="badge badge--dark">Sedan</span></div>
+            <div class="vehicle-card__body">
+              <span class="vehicle-card__brand">Mercedes-Benz</span>
+              <h3>CLA 200</h3>
+              <div class="vehicle-card__price">₹52 Lakh <small>*</small></div>
+              <ul class="vehicle-card__specs"><li><i class="fa-solid fa-gas-pump"></i> Petrol</li><li><i class="fa-solid fa-gears"></i> Automatic</li><li><i class="fa-solid fa-gauge-high"></i> 2.0L</li></ul>
+              <div class="vehicle-card__foot"><a href="car-details.html" class="btn btn--outline btn--block btn--sm">View Details <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="listing-note">
+          <i class="fa-solid fa-circle-info"></i>
+          <div>Category chips, search and filters are shown for layout demonstration only — filtering is not functional in this frontend-only website. * Prices are illustrative UI content, not verified on-road prices.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta__inner">
+        <div>
+          <span class="eyebrow">Need guidance?</span>
+          <h2>Find Your <span>Dream Car</span></h2>
+          <p>Ask our team about specifications, availability and more.</p>
+        </div>
+        <a href="contact.html" class="btn btn--primary btn--lg">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <a href="index.html" class="logo"><span class="logo-mark">A</span><span class="logo-text">AUTO<span>VERSE</span></span></a>
+          <p>A premium automobile showcase where luxury cars and performance bikes come together. Drive your dream, ride your passion.</p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer__col"><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="cars.html">Cars</a></li><li><a href="bikes.html">Bikes</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer__col"><h4>Categories</h4><ul><li><a href="cars.html">Luxury Cars</a></li><li><a href="cars.html">Sports Cars</a></li><li><a href="cars.html">SUV &amp; Sedan</a></li><li><a href="bikes.html">Sports Bikes</a></li><li><a href="bikes.html">Super Bikes</a></li></ul></div>
+        <div class="footer__col"><h4>Contact</h4><ul class="footer__contact"><li><i class="fa-solid fa-location-dot"></i><span>12 Performance Avenue, Motormap District, Mumbai 400001</span></li><li><i class="fa-solid fa-phone"></i><span>+91 98765 43210</span></li><li><i class="fa-solid fa-envelope"></i><span>hello@autoverse.example</span></li><li><i class="fa-solid fa-clock"></i><span>Mon – Sat, 10:00 AM – 7:00 PM</span></li></ul></div>
+      </div>
+      <div class="footer__bottom"><span>© 2026 AutoVerse. All rights reserved.</span><span>Drive Your Dream. <strong>Ride Your Passion.</strong></span></div>
+    </div>
+  </footer>
+
+</body>
+</html>

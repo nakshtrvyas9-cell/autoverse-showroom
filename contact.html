@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | AutoVerse</title>
+  <meta name="description" content="Contact AutoVerse for car and bike enquiries, showroom information and assistance.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo" aria-label="AutoVerse home">
+        <span class="logo-mark">A</span>
+        <span class="logo-text">AUTO<span>VERSE</span></span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-checkbox" aria-label="Toggle navigation">
+      <label for="nav-toggle" class="nav-toggle"><i class="fa-solid fa-bars"></i><i class="fa-solid fa-xmark"></i></label>
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li class="has-dropdown">
+            <a href="cars.html">Cars <i class="fa-solid fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="cars.html">All Cars</a></li>
+              <li><a href="cars.html">Luxury Cars</a></li>
+              <li><a href="cars.html">Sports Cars</a></li>
+              <li><a href="cars.html">SUV &amp; Sedan</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="bikes.html">Bikes <i class="fa-solid fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="bikes.html">All Bikes</a></li>
+              <li><a href="bikes.html">Sports Bikes</a></li>
+              <li><a href="bikes.html">Super Bikes</a></li>
+              <li><a href="bikes.html">Cruiser &amp; Naked</a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="contact.html" class="btn btn--primary btn--sm nav-cta">Enquire Now</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== PAGE HERO ========== -->
+    <section class="page-hero page-hero--contact">
+      <div class="container">
+        <nav class="breadcrumb"><a href="index.html">Home</a> <i class="fa-solid fa-chevron-right"></i> <span>Contact</span></nav>
+        <h1>Get in <span>Touch</span></h1>
+        <p>Have a question about a vehicle? Send us an enquiry or reach out directly — we're here to help.</p>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section">
+      <div class="container contact-grid">
+
+        <div class="contact-info">
+          <div class="contact-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <div><h4>Visit us</h4><p>12 Performance Avenue,<br>Motormap District, Mumbai 400001</p></div>
+          </div>
+          <div class="contact-card">
+            <i class="fa-solid fa-phone"></i>
+            <div><h4>Call us</h4><p><a href="tel:+919876543210">+91 98765 43210</a><br><a href="tel:+912245678900">+91 22 4567 8900</a></p></div>
+          </div>
+          <div class="contact-card">
+            <i class="fa-solid fa-envelope"></i>
+            <div><h4>Email us</h4><p><a href="mailto:hello@autoverse.example">hello@autoverse.example</a><br><a href="mailto:enquiries@autoverse.example">enquiries@autoverse.example</a></p></div>
+          </div>
+          <div class="contact-card">
+            <i class="fa-solid fa-clock"></i>
+            <div><h4>Opening hours</h4><p>Monday – Saturday: 10:00 AM – 7:00 PM<br>Sunday: By appointment</p></div>
+          </div>
+          <div class="contact-card">
+            <i class="fa-solid fa-share-nodes"></i>
+            <div>
+              <h4>Follow us</h4>
+              <div class="socials" style="margin-top:6px">
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="contact-form-wrap">
+            <span class="eyebrow">Enquiry form</span>
+            <h3>Send Us a Message</h3>
+            <p>Tell us what you're looking for and we'll get back to you.</p>
+
+            <form class="contact-form" action="#" method="post">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Full Name <span>*</span></label>
+                  <input type="text" id="name" name="name" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address <span>*</span></label>
+                  <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" id="phone" name="phone" placeholder="+91 00000 00000">
+                </div>
+                <div class="form-group">
+                  <label for="interest">Interested In</label>
+                  <select id="interest" name="interest">
+                    <option value="">Select a category</option>
+                    <option value="cars">Cars</option>
+                    <option value="bikes">Bikes</option>
+                    <option value="both">Cars &amp; Bikes</option>
+                    <option value="other">General enquiry</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="vehicle">Vehicle of Interest</label>
+                <input type="text" id="vehicle" name="vehicle" placeholder="e.g. BMW M4 Competition">
+              </div>
+              <div class="form-group">
+                <label for="message">Message <span>*</span></label>
+                <textarea id="message" name="message" placeholder="Tell us a little about what you're looking for..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--lg btn--block">Send Enquiry <i class="fa-solid fa-paper-plane"></i></button>
+              <p class="form-note"><i class="fa-solid fa-circle-info"></i><span>UI only — this frontend-only form does not submit or store any data.</span></p>
+            </form>
+          </div>
+
+          <div class="map-card">
+            <div class="map-card__pin">
+              <i class="fa-solid fa-location-dot"></i>
+              <strong>AutoVerse Showroom</strong>
+              <span>12 Performance Avenue, Motormap District, Mumbai 400001</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <a href="index.html" class="logo"><span class="logo-mark">A</span><span class="logo-text">AUTO<span>VERSE</span></span></a>
+          <p>A premium automobile showcase where luxury cars and performance bikes come together. Drive your dream, ride your passion.</p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer__col"><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="cars.html">Cars</a></li><li><a href="bikes.html">Bikes</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer__col"><h4>Categories</h4><ul><li><a href="cars.html">Luxury Cars</a></li><li><a href="cars.html">Sports Cars</a></li><li><a href="cars.html">SUV &amp; Sedan</a></li><li><a href="bikes.html">Sports Bikes</a></li><li><a href="bikes.html">Super Bikes</a></li></ul></div>
+        <div class="footer__col"><h4>Contact</h4><ul class="footer__contact"><li><i class="fa-solid fa-location-dot"></i><span>12 Performance Avenue, Motormap District, Mumbai 400001</span></li><li><i class="fa-solid fa-phone"></i><span>+91 98765 43210</span></li><li><i class="fa-solid fa-envelope"></i><span>hello@autoverse.example</span></li><li><i class="fa-solid fa-clock"></i><span>Mon – Sat, 10:00 AM – 7:00 PM</span></li></ul></div>
+      </div>
+      <div class="footer__bottom"><span>© 2026 AutoVerse. All rights reserved.</span><span>Drive Your Dream. <strong>Ride Your Passion.</strong></span></div>
+    </div>
+  </footer>
+
+</body>
+</html>
